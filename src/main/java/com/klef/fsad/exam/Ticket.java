@@ -19,7 +19,7 @@ public class Ticket
     private String name;
     private String status;
 
-    @Temporal(TemporalType.DATE)
+    @Temporal(TemporalDate.DATE)
     private Date date;
 
     public Ticket() {}

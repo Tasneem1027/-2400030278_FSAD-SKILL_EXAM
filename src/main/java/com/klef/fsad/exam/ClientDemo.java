@@ -19,7 +19,7 @@ public class ClientDemo
         SessionFactory sf = cfg.buildSessionFactory();
         Session session = sf.openSession();
 
-        // INSERT RECORD
+  
         Transaction tx = session.beginTransaction();
 
         Ticket t = new Ticket();
@@ -33,7 +33,7 @@ public class ClientDemo
         tx.commit();
         System.out.println("Ticket Inserted Successfully");
 
-        // UPDATE USING HQL
+   
         session.beginTransaction();
 
         String hql = "update Ticket set name=?1, status=?2 where id=?3";
